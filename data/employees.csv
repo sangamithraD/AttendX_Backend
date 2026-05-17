@@ -1,0 +1,14 @@
+employee_id,name,email,department,phone,leave_remaining,image_name
+EMP001,John,john@gmail.com,IT,9876543210,2,EMP001.jpg
+EMP002,Emma,emma@gmail.com,HR,9876543211,4,EMP002.jpg
+EMP003,David,david@gmail.com,Finance,9876543212,3,EMP003.jpg
+EMP004,Sophia,sophia@gmail.com,Marketing,9876543213,5,EMP004.jpg
+EMP005,Michael,michael@gmail.com,IT,9876543214,1,EMP005.jpg
+EMP006,Olivia,olivia@gmail.com,Sales,9876543215,2,EMP006.jpg
+EMP007,Daniel,daniel@gmail.com,Support,9876543216,4,EMP007.jpg
+EMP008,Ava,ava@gmail.com,Admin,9876543217,3,EMP008.jpg
+EMP009,James,james@gmail.com,Operations,9876543218,2,EMP009.jpg
+EMP010,Mia,mia@gmail.com,Testing,9876543219,5,EMP010.jpg
+EMP011,Stalin,stalin@gmail.com,IT,9876423901,10,EMP011.jpg
+EMP012,Jaya,jaya@gmail.com,Sales,8765412378,3,EMP012.jpg
+EMP013,Karuna,karuna@gmail.com,Finance,4567890321,17,EMP013.jpg
